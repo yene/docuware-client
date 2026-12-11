@@ -27,9 +27,9 @@ dw-client = "docuware.cli.dw:main"
 [dependency-groups]
 dev = [
     "pytest>=8.2.2,<9",
-    "basedpyright>=1.38.2,<2",
     "ruff>=0.15.5,<0.16",
     "pytest-cov>=7.0.0",
+    "ty>=1.4.0",
 ]
 
 [tool.uv]
@@ -47,11 +47,7 @@ addopts = "-ra -q"
 testpaths = ["tests"]
 norecursedirs = ["integration"]
 
-[tool.pyright]
-typeCheckingMode = "standard"
-useLibraryCodeForTypes = true
-venvPath = "."
-venv = ".venv"
+[tool.ty.src]
 # Keep untracked scratch files and build output out of the analysis so the
 # checker output stays usable as a regression signal.
 exclude = [
