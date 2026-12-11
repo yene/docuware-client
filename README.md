@@ -500,6 +500,12 @@ $ dw-client list --file-cabinet Archive --dialog custom --field DocNo
 ```
 
 
+## Development
+
+Install the development dependencies with `uv sync`. Run tests with
+`uv run pytest` and type checks with `uv run ty check`.
+
+
 ## Further reading
 
 * Entry point to [DocuWare's official documentation][2] of the REST API.
